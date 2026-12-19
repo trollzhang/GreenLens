@@ -21,6 +21,10 @@ GreenLens 是一个面向 Windows 的离线截图字形候选比对工具。它�
 - 复制候选文字、导出对照图
 - 本机离线处理，无需账号
 
+## 回测
+
+仓库附有 2.0、2.1、2.2 的历史回测报告与数据。它们使用不同的合成样本，不能直接合并为统一准确率，也不代表真实截图上的表现。查看 [回测说明与摘要](BACKTEST.md)、[2.0 逐图报告](backtest-2.0-detail.html)、[2.1 网格数据](backtest-2.1-grid.csv)、[2.2 多网格对照](backtest-2.2-multigrid.csv) 和 [54 张合成样本](backtest-2.0-samples.zip)。
+
 ## 从源码构建
 
 需要 Windows 和 .NET Framework C# 编译器。运行：
