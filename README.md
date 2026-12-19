@@ -26,11 +26,10 @@ GreenLens 是一个面向 Windows 的离线截图字形候选比对工具。它�
 需要 Windows 和 .NET Framework C# 编译器。运行：
 
 ```powershell
-.
-build.ps1
+.\build.ps1
 ```
 
-构建结果写入 `dist/GreenLens.exe`。脚本会查找 Windows 自带的 .NET Framework `csc.exe`，并编译 `src/` 下的应用源码。
+构建结果写入 `dist/GreenLens.exe`。脚本会查找 Windows 自带的 .NET Framework `csc.exe`，并编译仓库根目录下的应用源码。
 
 ## 项目文件
 
